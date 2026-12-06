@@ -2,7 +2,7 @@
 
 # Bonjour, je suis Valentin Ratigniet 👋
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1200&color=137A8B&center=true&vCenter=true&width=650&lines=Analyste+%2F+Ing%C3%A9nieur+Donn%C3%A9es;29+projets+data+de+bout+en+bout;PostgreSQL+%C2%B7+SQL+Server+%C2%B7+dbt+%C2%B7+Power+BI+%C2%B7+BigQuery+%C2%B7+R" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1200&color=137A8B&center=true&vCenter=true&width=650&lines=Analyste+%2F+Ing%C3%A9nieur+Donn%C3%A9es;30+projets+data+de+bout+en+bout;PostgreSQL+%C2%B7+SQL+Server+%C2%B7+dbt+%C2%B7+Power+BI+%C2%B7+BigQuery+%C2%B7+R" alt="Typing SVG" />
 
 **Profil hybride** : culture financière (Master Économie Appliquée + alternance
 Business Analyst) et ingénierie de données. Ce profil n'est pas une collection
@@ -78,7 +78,7 @@ projets.
 | **Data Analyst** | [27 · Qualité de l'air à météo égale](https://github.com/valentinratigniet-byte/projet-27-qualite-air-mel) (normalisation météo, note d'analyse) → [22 · Prix immobilier MEL](https://github.com/valentinratigniet-byte/projet-22-prix-immobilier-mel) (73 000 ventes réelles, économétrie) → [23 · Urgences HDF en R](https://github.com/valentinratigniet-byte/projet-23-urgences-hdf-r) (R Markdown, qualité des données) → [30 · Un tableau de bord, trois outils](https://github.com/valentinratigniet-byte/projet-30-trois-outils-bi) (Tableau, Data Studio, Qlik, note de décision) → [01 · Olist](https://github.com/valentinratigniet-byte/projet-01-analyse-ventes-ecommerce) (données réelles, ~100k commandes) → [09 · Dashboard Power BI](https://github.com/valentinratigniet-byte/projet-09-dashboard-powerbi) → [08 · SQL analytique](https://github.com/valentinratigniet-byte/projet-08-sql-analytique) |
 | **Machine learning** | [29 · Prévision de consommation face à RTE](https://github.com/valentinratigniet-byte/projet-29-prevision-consommation) (LightGBM, backtest, MLflow, API en production) → [25 · Agent IA sur BigQuery](https://github.com/valentinratigniet-byte/projet-25-agent-ia-bigquery) → [05 · RAG financier](https://github.com/valentinratigniet-byte/projet-05-assistant-analyse-financiere-rag) |
 | **Data Engineer** | [19 · Plateforme multi-domaines](https://github.com/valentinratigniet-byte/projet-19-plateforme-entreprise) → [21 · Entrepôt transport](https://github.com/valentinratigniet-byte/projet-21-entrepot-transport) → [13 · BigQuery](https://github.com/valentinratigniet-byte/projet-13-entrepot-central-bigquery) → [26 · Migration Oracle → SQL Server](https://github.com/valentinratigniet-byte/projet-26-migration-oracle-sqlserver) → [20 · Databricks](https://github.com/valentinratigniet-byte/projet-20-pilotage-projets-databricks) |
-| **Business Analyst / Contrôle de gestion** | [32 · Clôture mensuelle automatisée](https://github.com/valentinratigniet-byte/projet-32-cloture-mensuelle) (BPMN, cahier des charges, recette, RPA) → [21 · Spécification fonctionnelle → entrepôt](https://github.com/valentinratigniet-byte/projet-21-entrepot-transport/blob/main/docs/00-specification-fonctionnelle.md) (23 user stories, règles de gestion, recette) → [15 · Écarts Prix/Volume/Mix](https://github.com/valentinratigniet-byte/projet-15-reporting-ecarts-cg) → [17 · ABC costing](https://github.com/valentinratigniet-byte/projet-17-rentabilite-produit-client) → [16 · Business case](https://github.com/valentinratigniet-byte/projet-16-business-case-investissement) |
+| **Business Analyst / Contrôle de gestion** | [37 · SignalConso, du besoin à la recette](https://github.com/valentinratigniet-byte/projet-37-signalconso) (recueil, user stories, MoSCoW) → [32 · Clôture mensuelle automatisée](https://github.com/valentinratigniet-byte/projet-32-cloture-mensuelle) (BPMN, cahier des charges, recette, RPA) → [21 · Spécification fonctionnelle → entrepôt](https://github.com/valentinratigniet-byte/projet-21-entrepot-transport/blob/main/docs/00-specification-fonctionnelle.md) (23 user stories, règles de gestion, recette) → [15 · Écarts Prix/Volume/Mix](https://github.com/valentinratigniet-byte/projet-15-reporting-ecarts-cg) → [17 · ABC costing](https://github.com/valentinratigniet-byte/projet-17-rentabilite-produit-client) → [16 · Business case](https://github.com/valentinratigniet-byte/projet-16-business-case-investissement) |
 | **2 minutes seulement** | Le diagramme ci-dessous, puis [14 · Filiation](https://github.com/valentinratigniet-byte/projet-14-filiation) : cliquer un indicateur et remonter jusqu'à la donnée brute |
 
 ## 🧩 L'écosystème
@@ -312,6 +312,24 @@ modèle.
 </details>
 
 ### 💼 Contrôleur de gestion / Business Analyst — du chiffre à la décision
+
+<details open>
+<summary>⭐ <b>37 · SignalConso : du besoin à la recette</b> — business analysis de bout en bout sur 1,8 million de signalements réels <i>(déplié)</i></summary>
+
+**Problème** : un signalement de consommateur transmis à une entreprise sur trois n'obtient jamais de réponse.
+Où le parcours fuit-il, et que changer ?
+
+**Méthode** : cadrage et parties prenantes ; recueil du besoin à partir des sources publiques et des données ouvertes
+(aucun entretien inventé : hypothèses à valider et guide d'entretien) ; BPMN 2.0 du parcours actuel et cible ;
+7 user stories avec critères d'acceptation, priorisées en MoSCoW ; maquette ; tableau de pilotage ; cahier de recette
+automatisé.
+
+**Résultats** : la fuite est la **lecture**, pas la réponse (279 537 signalements jamais lus ; une entreprise qui
+lit répond 9 fois sur 10) ; quatre secteurs sous 70 % de lecture concentrent 75 752 non lus. **17 cas de recette sur 17.**
+
+![BPMN](https://img.shields.io/badge/-BPMN%202.0-555?style=flat-square) ![User stories](https://img.shields.io/badge/-User%20stories%20%C2%B7%20MoSCoW-E4A93C?style=flat-square) ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Playwright](https://img.shields.io/badge/-Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
+· [Repo](https://github.com/valentinratigniet-byte/projet-37-signalconso) · [Tableau de pilotage en ligne](https://valentinratigniet-byte.github.io/projet-37-signalconso/app/) · [Recueil du besoin](https://github.com/valentinratigniet-byte/projet-37-signalconso/blob/main/docs/02_recueil.md)
+</details>
 
 <details open>
 <summary>⭐ <b>32 · Clôture mensuelle automatisée</b> — BPMN et cahier des charges, 8 contrôles sur FEC, Power Query au centime, robot Power Automate <i>(déplié)</i></summary>
@@ -677,8 +695,8 @@ refus explicite mesuré).
 
 | Pratique | Comment elle est appliquée ici |
 |---|---|
-| **Un repo = un projet** | 29 dépôts indépendants, chacun avec un README structuré (problème → méthode → résultats chiffrés → reproduction) |
-| **Tests systématiques, vérifiés par CI** | dbt tests (unicité, non-nullité, intégrité référentielle) sur les projets 04/10/11/13/18 ; tests qualité Python sur les projets 02/09/12/14 ; constats d'analyse rejoués sur les données réelles (Olist) sur le projet 01 ; asserts d'identité/réconciliation comptable sur les projets 15/16/17 ; RLS testée avec les vrais rôles sur les projets 18/19 ; tests PySpark sur le projet 20 ; parité KPI par KPI Power BI ↔ entrepôt sur le projet 21 ; 77 tests testthat dont la détection exacte d'un catalogue de défauts sur le projet 23  ; 10 chiffres de référence recalculés hors outils sur le projet 30 ; absence de fuite d'information testée sur le projet 29 ; 8 anomalies comptables injectées et détectées sur le projet 32 ; 28 des 29 dépôts ont une CI GitHub Actions qui rejoue le pipeline à chaque push — badge cliquable dans chaque README concerné, pas juste une affirmation |
+| **Un repo = un projet** | 30 dépôts indépendants, chacun avec un README structuré (problème → méthode → résultats chiffrés → reproduction) |
+| **Tests systématiques, vérifiés par CI** | dbt tests (unicité, non-nullité, intégrité référentielle) sur les projets 04/10/11/13/18 ; tests qualité Python sur les projets 02/09/12/14 ; constats d'analyse rejoués sur les données réelles (Olist) sur le projet 01 ; asserts d'identité/réconciliation comptable sur les projets 15/16/17 ; RLS testée avec les vrais rôles sur les projets 18/19 ; tests PySpark sur le projet 20 ; parité KPI par KPI Power BI ↔ entrepôt sur le projet 21 ; 77 tests testthat dont la détection exacte d'un catalogue de défauts sur le projet 23  ; 10 chiffres de référence recalculés hors outils sur le projet 30 ; absence de fuite d'information testée sur le projet 29 ; 8 anomalies comptables injectées et détectées sur le projet 32 ; cahier de recette rejoué dans le navigateur sur le projet 37 ; 29 des 30 dépôts ont une CI GitHub Actions qui rejoue le pipeline à chaque push — badge cliquable dans chaque README concerné, pas juste une affirmation |
 | **Documentation vivante** | Journal de bord par projet, descriptions **in-situ** dans les modèles Power BI, dictionnaires de données générés (pas de doc qui se périme dans un coin) |
 | **Secrets jamais commités** | `.gitignore` systématique, clés de service hors repo, tout secret lu depuis l'environnement (`ANTHROPIC_API_KEY`, `GOOGLE_APPLICATION_CREDENTIALS`) |
 | **Moindre privilège** | Comptes de service à droits scopés (IAM BigQuery : `dataEditor` + `jobUser`, jamais `Owner`) |
@@ -714,7 +732,7 @@ Retrouve le point de départ recommandé plus haut, dans
 Charte commune **« Petrol & Ambre »** appliquée à tous les dashboards et
 documents du portfolio : <code>#137A8B</code> (signature), <code>#E4A93C</code>
 (accent), déclinée en thème Power BI réutilisable — un détail qui compte
-autant que le code pour donner une impression de cohérence sur 29 projets.
+autant que le code pour donner une impression de cohérence sur 30 projets.
 
 <div align="center">
 

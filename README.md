@@ -2,7 +2,7 @@
 
 # Bonjour, je suis Valentin Ratigniet 👋
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1200&color=137A8B&center=true&vCenter=true&width=650&lines=Analyste+%2F+Ing%C3%A9nieur+Donn%C3%A9es;34+projets+data+de+bout+en+bout;PostgreSQL+%C2%B7+SQL+Server+%C2%B7+dbt+%C2%B7+Power+BI+%C2%B7+BigQuery+%C2%B7+R" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1200&color=137A8B&center=true&vCenter=true&width=650&lines=Analyste+%2F+Ing%C3%A9nieur+Donn%C3%A9es;35+projets+data+de+bout+en+bout;PostgreSQL+%C2%B7+SQL+Server+%C2%B7+dbt+%C2%B7+Power+BI+%C2%B7+BigQuery+%C2%B7+R" alt="Typing SVG" />
 
 **Profil hybride** : culture financière (Master Économie Appliquée + alternance
 Business Analyst) et ingénierie de données. Ce profil n'est pas une collection
@@ -75,7 +75,7 @@ projets.
 
 | Vous recrutez un·e... | Commencez par... |
 |---|---|
-| **Data Analyst** | [38 · Analyse digitale d'une boutique en ligne](https://github.com/valentinratigniet-byte/projet-38-analyse-digitale) (entonnoir GA4, tracking recetté, A/B test) → [27 · Qualité de l'air à météo égale](https://github.com/valentinratigniet-byte/projet-27-qualite-air-mel) (normalisation météo, note d'analyse) → [22 · Prix immobilier MEL](https://github.com/valentinratigniet-byte/projet-22-prix-immobilier-mel) (73 000 ventes réelles, économétrie) → [23 · Urgences HDF en R](https://github.com/valentinratigniet-byte/projet-23-urgences-hdf-r) (R Markdown, qualité des données) → [30 · Un tableau de bord, trois outils](https://github.com/valentinratigniet-byte/projet-30-trois-outils-bi) (Tableau, Data Studio, Qlik, note de décision) → [01 · Olist](https://github.com/valentinratigniet-byte/projet-01-analyse-ventes-ecommerce) (données réelles, ~100k commandes) → [09 · Dashboard Power BI](https://github.com/valentinratigniet-byte/projet-09-dashboard-powerbi) → [08 · SQL analytique](https://github.com/valentinratigniet-byte/projet-08-sql-analytique) |
+| **Data Analyst** | [34 · Signaux de fraude, graphe Neo4j](https://github.com/valentinratigniet-byte/projet-34-graphe-fraude) (Neo4j, Cypher, open data) → [38 · Analyse digitale d'une boutique en ligne](https://github.com/valentinratigniet-byte/projet-38-analyse-digitale) (entonnoir GA4, tracking recetté, A/B test) → [27 · Qualité de l'air à météo égale](https://github.com/valentinratigniet-byte/projet-27-qualite-air-mel) (normalisation météo, note d'analyse) → [22 · Prix immobilier MEL](https://github.com/valentinratigniet-byte/projet-22-prix-immobilier-mel) (73 000 ventes réelles, économétrie) → [23 · Urgences HDF en R](https://github.com/valentinratigniet-byte/projet-23-urgences-hdf-r) (R Markdown, qualité des données) → [30 · Un tableau de bord, trois outils](https://github.com/valentinratigniet-byte/projet-30-trois-outils-bi) (Tableau, Data Studio, Qlik, note de décision) → [01 · Olist](https://github.com/valentinratigniet-byte/projet-01-analyse-ventes-ecommerce) (données réelles, ~100k commandes) → [09 · Dashboard Power BI](https://github.com/valentinratigniet-byte/projet-09-dashboard-powerbi) → [08 · SQL analytique](https://github.com/valentinratigniet-byte/projet-08-sql-analytique) |
 | **Machine learning** | [29 · Prévision de consommation face à RTE](https://github.com/valentinratigniet-byte/projet-29-prevision-consommation) (LightGBM, backtest, MLflow, API en production) → [25 · Agent IA sur BigQuery](https://github.com/valentinratigniet-byte/projet-25-agent-ia-bigquery) → [05 · RAG financier](https://github.com/valentinratigniet-byte/projet-05-assistant-analyse-financiere-rag) |
 | **Data Engineer** | [31 · Entrepôt événementiel sur GCP](https://github.com/valentinratigniet-byte/projet-31-gcp-evenementiel) (Pub/Sub, Cloud Run, Dataform, Terraform, FinOps) → [28 · Ilévia en temps réel](https://github.com/valentinratigniet-byte/projet-28-ilevia-temps-reel) (Kafka, TimescaleDB, Grafana public) → [19 · Plateforme multi-domaines](https://github.com/valentinratigniet-byte/projet-19-plateforme-entreprise) → [21 · Entrepôt transport](https://github.com/valentinratigniet-byte/projet-21-entrepot-transport) → [13 · BigQuery](https://github.com/valentinratigniet-byte/projet-13-entrepot-central-bigquery) → [26 · Migration Oracle → SQL Server](https://github.com/valentinratigniet-byte/projet-26-migration-oracle-sqlserver) → [20 · Databricks](https://github.com/valentinratigniet-byte/projet-20-pilotage-projets-databricks) |
 | **Business Analyst / Contrôle de gestion** | [39 · Groupe en mutation : filiale britannique et facture électronique](https://github.com/valentinratigniet-byte/projet-39-groupe-en-mutation) (cadrage, impacts, BPMN, spécifications, recette) → [37 · SignalConso, du besoin à la recette](https://github.com/valentinratigniet-byte/projet-37-signalconso) (recueil, user stories, MoSCoW) → [32 · Clôture mensuelle automatisée](https://github.com/valentinratigniet-byte/projet-32-cloture-mensuelle) (BPMN, cahier des charges, recette, RPA) → [21 · Spécification fonctionnelle → entrepôt](https://github.com/valentinratigniet-byte/projet-21-entrepot-transport/blob/main/docs/00-specification-fonctionnelle.md) (23 user stories, règles de gestion, recette) → [15 · Écarts Prix/Volume/Mix](https://github.com/valentinratigniet-byte/projet-15-reporting-ecarts-cg) → [17 · ABC costing](https://github.com/valentinratigniet-byte/projet-17-rentabilite-produit-client) → [16 · Business case](https://github.com/valentinratigniet-byte/projet-16-business-case-investissement) |
@@ -147,6 +147,23 @@ source — utilisé dans les projets 04, 10, 11 et 13.
 ## 📂 Projets — classés par compétence dominante
 
 ### 📊 Data Analyst — de la donnée brute à la décision
+
+<details open>
+<summary>⭐ <b>34 · Signaux de fraude dans les marchés publics</b> — graphe Neo4j, Cypher, score expliqué <i>(déplié)</i></summary>
+<br>
+
+**Problème** : une cellule anti-fraude ne peut pas relire les 123 432 marchés publics des acheteurs des Hauts-de-France.
+Quels couples acheteur × titulaire méritent qu'un analyste y passe une heure, et pourquoi ?
+**Méthode** : marchés (DECP), Sirene et dirigeants (RNE) dans un graphe **Neo4j** (309 076 relations, rapproché de la
+source à l'euro près) ; six signaux en **Cypher** (dirigeant commun, adresse partagée, société récente, concentration,
+sans concurrence, juste sous le seuil), testés en CI sur un graphe dont la réponse est connue ; score expliqué.
+**Résultat** : **2 742 cas, dont 90 prioritaires** ; motif dominant : deux petites entreprises au même dirigeant et à la
+même adresse, gagnantes chez le même acheteur. [Fiches de cas](https://github.com/valentinratigniet-byte/projet-34-graphe-fraude/blob/main/CAS.md) pseudonymisées, chacune ouverte
+par l'explication innocente à écarter ; [note de méthode](https://github.com/valentinratigniet-byte/projet-34-graphe-fraude/blob/main/NOTE_DE_METHODE.md) (angles morts, réglage).
+
+![Neo4j](https://img.shields.io/badge/-Neo4j-018BFF?style=flat-square&logo=neo4j&logoColor=white) ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![DuckDB](https://img.shields.io/badge/-DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black) ![Open data](https://img.shields.io/badge/-Open%20data-137A8B?style=flat-square)
+· [Repo](https://github.com/valentinratigniet-byte/projet-34-graphe-fraude) · [Fiches de cas](https://github.com/valentinratigniet-byte/projet-34-graphe-fraude/blob/main/CAS.md) · [Note de méthode](https://github.com/valentinratigniet-byte/projet-34-graphe-fraude/blob/main/NOTE_DE_METHODE.md)
+</details>
 
 <details open>
 <summary>⭐ <b>38 · Analyse digitale d'une boutique en ligne</b> — export GA4 réel, entonnoir, recette du tracking, lecture d'A/B test <i>(déplié)</i></summary>
@@ -772,7 +789,7 @@ refus explicite mesuré).
 
 | Pratique | Comment elle est appliquée ici |
 |---|---|
-| **Un repo = un projet** | 34 dépôts indépendants, chacun avec un README structuré (problème → méthode → résultats chiffrés → reproduction) |
+| **Un repo = un projet** | 35 dépôts indépendants, chacun avec un README structuré (problème → méthode → résultats chiffrés → reproduction) |
 | **Tests systématiques, vérifiés par CI** | dbt tests (unicité, non-nullité, intégrité référentielle) sur les projets 04/10/11/13/18 ; tests qualité Python sur les projets 02/09/12/14 ; constats d'analyse rejoués sur les données réelles (Olist) sur le projet 01 ; asserts d'identité/réconciliation comptable sur les projets 15/16/17 ; RLS testée avec les vrais rôles sur les projets 18/19 ; tests PySpark sur le projet 20 ; parité KPI par KPI Power BI ↔ entrepôt sur le projet 21 ; 77 tests testthat dont la détection exacte d'un catalogue de défauts sur le projet 23  ; 10 chiffres de référence recalculés hors outils sur le projet 30 ; absence de fuite d'information testée sur le projet 29 ; 8 anomalies comptables injectées et détectées sur le projet 32 ; cahier de recette rejoué dans le navigateur sur le projet 37 ; 23 anomalies injectées (conversion, intragroupe, facture électronique) détectées sur le projet 39 ; jointure temps réel × horaires théoriques testée dans un vrai TimescaleDB sur le projet 28 ; 31 des 32 dépôts ont une CI GitHub Actions qui rejoue le pipeline à chaque push — badge cliquable dans chaque README concerné, pas juste une affirmation |
 | **Documentation vivante** | Journal de bord par projet, descriptions **in-situ** dans les modèles Power BI, dictionnaires de données générés (pas de doc qui se périme dans un coin) |
 | **Secrets jamais commités** | `.gitignore` systématique, clés de service hors repo, tout secret lu depuis l'environnement (`ANTHROPIC_API_KEY`, `GOOGLE_APPLICATION_CREDENTIALS`) |
@@ -809,7 +826,7 @@ Retrouve le point de départ recommandé plus haut, dans
 Charte commune **« Petrol & Ambre »** appliquée à tous les dashboards et
 documents du portfolio : <code>#137A8B</code> (signature), <code>#E4A93C</code>
 (accent), déclinée en thème Power BI réutilisable — un détail qui compte
-autant que le code pour donner une impression de cohérence sur 34 projets.
+autant que le code pour donner une impression de cohérence sur 35 projets.
 
 <div align="center">
 
